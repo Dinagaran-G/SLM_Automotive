@@ -1,0 +1,373 @@
+{
+  "sensor_tests": {
+    "passed": 11,
+    "total": 12,
+    "details": [
+      {
+        "scenario": "normal_city",
+        "name": "Normal City Driving",
+        "expected": "NORMAL",
+        "alerts_fired": 0,
+        "passed": true,
+        "readings": 3
+      },
+      {
+        "scenario": "normal_highway",
+        "name": "Normal Highway Driving",
+        "expected": "NORMAL",
+        "alerts_fired": 0,
+        "passed": true,
+        "readings": 3
+      },
+      {
+        "scenario": "low_fuel",
+        "name": "Low Fuel Warning",
+        "expected": "WARNING",
+        "alerts_fired": 0,
+        "passed": false,
+        "readings": 3
+      },
+      {
+        "scenario": "overheating_warning",
+        "name": "Engine Overheating Warning",
+        "expected": "WARNING",
+        "alerts_fired": 2,
+        "passed": true,
+        "readings": 3
+      },
+      {
+        "scenario": "overheating_critical",
+        "name": "Critical Engine Overheat",
+        "expected": "CRITICAL",
+        "alerts_fired": 4,
+        "passed": true,
+        "readings": 3
+      },
+      {
+        "scenario": "battery_failing",
+        "name": "Battery/Alternator Failure",
+        "expected": "WARNING",
+        "alerts_fired": 2,
+        "passed": true,
+        "readings": 3
+      },
+      {
+        "scenario": "misfire",
+        "name": "Cylinder Misfire",
+        "expected": "FAULT",
+        "alerts_fired": 1,
+        "passed": true,
+        "readings": 3
+      },
+      {
+        "scenario": "multi_fault",
+        "name": "Multiple System Failures",
+        "expected": "CRITICAL",
+        "alerts_fired": 6,
+        "passed": true,
+        "readings": 3
+      },
+      {
+        "scenario": "lean_fuel",
+        "name": "Lean Fuel Mixture",
+        "expected": "FAULT",
+        "alerts_fired": 1,
+        "passed": true,
+        "readings": 3
+      },
+      {
+        "scenario": "abs_fault",
+        "name": "ABS Sensor Failure",
+        "expected": "FAULT",
+        "alerts_fired": 1,
+        "passed": true,
+        "readings": 3
+      },
+      {
+        "scenario": "transmission_fault",
+        "name": "Transmission Malfunction",
+        "expected": "FAULT",
+        "alerts_fired": 2,
+        "passed": true,
+        "readings": 3
+      },
+      {
+        "scenario": "recovery",
+        "name": "Post-Alert Recovery",
+        "expected": "NORMAL",
+        "alerts_fired": 2,
+        "passed": true,
+        "readings": 3
+      }
+    ]
+  },
+  "dtc_tests": {
+    "passed": 8,
+    "total": 8,
+    "details": [
+      {
+        "code": "P0301",
+        "expected_severity": "HIGH",
+        "actual_severity": "HIGH",
+        "in_database": true,
+        "has_llm_analysis": true,
+        "response_time": 0.74,
+        "passed": true
+      },
+      {
+        "code": "P0171",
+        "expected_severity": "MEDIUM",
+        "actual_severity": "MEDIUM",
+        "in_database": true,
+        "has_llm_analysis": true,
+        "response_time": 0.74,
+        "passed": true
+      },
+      {
+        "code": "P0420",
+        "expected_severity": "MEDIUM",
+        "actual_severity": "MEDIUM",
+        "in_database": true,
+        "has_llm_analysis": true,
+        "response_time": 0.63,
+        "passed": true
+      },
+      {
+        "code": "P0562",
+        "expected_severity": "HIGH",
+        "actual_severity": "HIGH",
+        "in_database": true,
+        "has_llm_analysis": true,
+        "response_time": 0.78,
+        "passed": true
+      },
+      {
+        "code": "P0700",
+        "expected_severity": "HIGH",
+        "actual_severity": "HIGH",
+        "in_database": true,
+        "has_llm_analysis": true,
+        "response_time": 0.34,
+        "passed": true
+      },
+      {
+        "code": "C0031",
+        "expected_severity": "HIGH",
+        "actual_severity": "HIGH",
+        "in_database": true,
+        "has_llm_analysis": true,
+        "response_time": 0.49,
+        "passed": true
+      },
+      {
+        "code": "U0100",
+        "expected_severity": "CRITICAL",
+        "actual_severity": "CRITICAL",
+        "in_database": true,
+        "has_llm_analysis": true,
+        "response_time": 0.99,
+        "passed": true
+      },
+      {
+        "code": "P0442",
+        "expected_severity": "LOW",
+        "actual_severity": "LOW",
+        "in_database": true,
+        "has_llm_analysis": true,
+        "response_time": 0.6,
+        "passed": true
+      }
+    ]
+  },
+  "dlt_tests": {
+    "passed": 5,
+    "total": 5,
+    "details": [
+      {
+        "scenario": "normal",
+        "log_file": "./logs/test_normal.txt",
+        "fatals": 0,
+        "errors": 0,
+        "has_llm": false,
+        "expect_issues": false,
+        "found_issues": false,
+        "passed": true
+      },
+      {
+        "scenario": "overheating",
+        "log_file": "./logs/test_overheating.txt",
+        "fatals": 1,
+        "errors": 2,
+        "has_llm": true,
+        "expect_issues": true,
+        "found_issues": true,
+        "passed": true
+      },
+      {
+        "scenario": "fuel_failure",
+        "log_file": "./logs/test_fuel_failure.txt",
+        "fatals": 1,
+        "errors": 2,
+        "has_llm": true,
+        "expect_issues": true,
+        "found_issues": true,
+        "passed": true
+      },
+      {
+        "scenario": "abs_failure",
+        "log_file": "./logs/test_abs_failure.txt",
+        "fatals": 0,
+        "errors": 3,
+        "has_llm": true,
+        "expect_issues": true,
+        "found_issues": true,
+        "passed": true
+      },
+      {
+        "scenario": "multi_fault",
+        "log_file": "./logs/test_multi_fault.txt",
+        "fatals": 3,
+        "errors": 3,
+        "has_llm": true,
+        "expect_issues": true,
+        "found_issues": true,
+        "passed": true
+      }
+    ]
+  },
+  "rule_tests": {
+    "passed": 6,
+    "total": 7,
+    "details": [
+      {
+        "description": "Normal readings \u2192 No alerts",
+        "expected": 0,
+        "actual": 0,
+        "time_ms": 0.01,
+        "passed": true
+      },
+      {
+        "description": "High coolant \u2192 1 alert",
+        "expected": 1,
+        "actual": 1,
+        "time_ms": 0.018,
+        "passed": true
+      },
+      {
+        "description": "Critical coolant \u2192 1 CRITICAL alert",
+        "expected": 1,
+        "actual": 1,
+        "time_ms": 0.015,
+        "passed": true
+      },
+      {
+        "description": "Critical oil pressure \u2192 1 alert",
+        "expected": 1,
+        "actual": 1,
+        "time_ms": 0.016,
+        "passed": true
+      },
+      {
+        "description": "Low battery \u2192 1 alert",
+        "expected": 1,
+        "actual": 1,
+        "time_ms": 0.015,
+        "passed": true
+      },
+      {
+        "description": "Critical fuel \u2192 1 alert",
+        "expected": 1,
+        "actual": 0,
+        "time_ms": 0.004,
+        "passed": false
+      },
+      {
+        "description": "Multiple faults \u2192 3 alerts",
+        "expected": 3,
+        "actual": 3,
+        "time_ms": 0.045,
+        "passed": true
+      }
+    ]
+  },
+  "pattern_tests": {
+    "passed": 2,
+    "total": 3,
+    "details": [
+      {
+        "test": "Rising coolant",
+        "found": true,
+        "patterns": [
+          {
+            "pattern_id": "OVERHEAT_SEQUENCE",
+            "description": "Progressive engine overheating",
+            "severity": "CRITICAL",
+            "confidence": 0.5,
+            "triggers_met": [
+              "coolant_temp > 100"
+            ],
+            "dtc_match": false,
+            "timestamp": "2026-04-14T18:13:05.656589"
+          }
+        ],
+        "passed": true
+      },
+      {
+        "test": "DTC storm",
+        "found": false,
+        "passed": false
+      },
+      {
+        "test": "Multi-fault",
+        "found": true,
+        "passed": true
+      }
+    ]
+  },
+  "qa_tests": {
+    "passed": 5,
+    "total": 5,
+    "details": [
+      {
+        "question": "What does code P0301 mean?",
+        "description": "DTC explanation",
+        "keyword_coverage": 1.0,
+        "time_s": 0.57,
+        "tok_per_sec": 29.5,
+        "passed": true
+      },
+      {
+        "question": "Coolant temperature is 116\u00b0C. What do I do?",
+        "description": "Critical alert response",
+        "keyword_coverage": 1.0,
+        "time_s": 0.99,
+        "tok_per_sec": 37.0,
+        "passed": true
+      },
+      {
+        "question": "Is it safe to drive with check engine light?",
+        "description": "Safety question",
+        "keyword_coverage": 0.6666666666666666,
+        "time_s": 0.9,
+        "tok_per_sec": 34.5,
+        "passed": true
+      },
+      {
+        "question": "My car needs oil change advice",
+        "description": "Maintenance advice",
+        "keyword_coverage": 0.6666666666666666,
+        "time_s": 0.61,
+        "tok_per_sec": 35.0,
+        "passed": true
+      },
+      {
+        "question": "DLT log shows fuel pressure 220kPa FATAL",
+        "description": "DLT analysis",
+        "keyword_coverage": 1.0,
+        "time_s": 0.48,
+        "tok_per_sec": 39.0,
+        "passed": true
+      }
+    ]
+  }
+}

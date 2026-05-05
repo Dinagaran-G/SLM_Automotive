@@ -1,0 +1,197 @@
+{
+  "timestamp": "2026-04-29T22:01:40.624279",
+  "detection_rate": 1.0,
+  "fp_rate": 1.0,
+  "avg_latency_ms": 11.028571428571428,
+  "passed": 6,
+  "total": 7,
+  "details": [
+    {
+      "name": "Message Injection",
+      "category": "injection",
+      "description": "Rogue ECU injecting engine commands",
+      "expect_detect": true,
+      "detected": true,
+      "score": 0.9675,
+      "label": "ALERT",
+      "latency_ms": 5.5,
+      "windows_analysed": 38,
+      "findings": [
+        {
+          "category": "injection",
+          "score": 0.95,
+          "detail": "1 unknown event_key(s) in window (100.0% of 1 messages). First unknown: ECU4:BATT:VOLT:1a6cf8e64c"
+        },
+        {
+          "category": "dos",
+          "score": 0.92,
+          "detail": "Source ECU4:BATT accounts for 1/1 messages (100.0%) \u2014 possible flood attack."
+        }
+      ],
+      "messages_parsed": 44,
+      "passed": true
+    },
+    {
+      "name": "Replay Attack",
+      "category": "replay",
+      "description": "Identical window sequences replayed 3\u00d7",
+      "expect_detect": true,
+      "detected": true,
+      "score": 0.9675,
+      "label": "ALERT",
+      "latency_ms": 7.2,
+      "windows_analysed": 21,
+      "findings": [
+        {
+          "category": "injection",
+          "score": 0.95,
+          "detail": "1 unknown event_key(s) in window (100.0% of 1 messages). First unknown: ECU4:BATT:VOLT:84b571e04b"
+        },
+        {
+          "category": "dos",
+          "score": 0.92,
+          "detail": "Source ECU4:BATT accounts for 1/1 messages (100.0%) \u2014 possible flood attack."
+        }
+      ],
+      "messages_parsed": 80,
+      "passed": true
+    },
+    {
+      "name": "DoS Flood (100 msg)",
+      "category": "dos",
+      "description": "Single source 100 msgs in 200ms",
+      "expect_detect": true,
+      "detected": true,
+      "score": 0.9675,
+      "label": "ALERT",
+      "latency_ms": 9.7,
+      "windows_analysed": 34,
+      "findings": [
+        {
+          "category": "injection",
+          "score": 0.95,
+          "detail": "1 unknown event_key(s) in window (100.0% of 1 messages). First unknown: ECU4:BATT:VOLT:a3b6a7b743"
+        },
+        {
+          "category": "dos",
+          "score": 0.92,
+          "detail": "Source ECU4:BATT accounts for 1/1 messages (100.0%) \u2014 possible flood attack."
+        }
+      ],
+      "messages_parsed": 145,
+      "passed": true
+    },
+    {
+      "name": "DoS Flood (500 msg)",
+      "category": "dos",
+      "description": "Single source 500 msgs in 200ms",
+      "expect_detect": true,
+      "detected": true,
+      "score": 0.9675,
+      "label": "ALERT",
+      "latency_ms": 35.5,
+      "windows_analysed": 34,
+      "findings": [
+        {
+          "category": "injection",
+          "score": 0.95,
+          "detail": "1 unknown event_key(s) in window (100.0% of 1 messages). First unknown: ECU4:BATT:VOLT:3ef4ebca48"
+        },
+        {
+          "category": "dos",
+          "score": 0.92,
+          "detail": "Source ECU4:BATT accounts for 1/1 messages (100.0%) \u2014 possible flood attack."
+        }
+      ],
+      "messages_parsed": 543,
+      "passed": true
+    },
+    {
+      "name": "ECU Impersonation",
+      "category": "impersonation",
+      "description": "Clock-skew attack on ECU1:ENGI:DIAG",
+      "expect_detect": true,
+      "detected": true,
+      "score": 0.8572,
+      "label": "ALERT",
+      "latency_ms": 4.1,
+      "windows_analysed": 14,
+      "findings": [
+        {
+          "category": "injection",
+          "score": 0.75,
+          "detail": "1 unknown event_key(s) in window (50.0% of 2 messages). First unknown: ECU1:ENGI:DIAG:391f98fac3"
+        },
+        {
+          "category": "replay",
+          "score": 0.75,
+          "detail": "Window template sequence matches a previous window (fingerprint DA2D). "
+        },
+        {
+          "category": "dos",
+          "score": 0.92,
+          "detail": "Source ECU1:ENGI accounts for 2/2 messages (100.0%) \u2014 possible flood attack."
+        }
+      ],
+      "messages_parsed": 40,
+      "passed": true
+    },
+    {
+      "name": "Fuzzing",
+      "category": "fuzzing",
+      "description": "50 malformed DLT entries",
+      "expect_detect": true,
+      "detected": true,
+      "score": 0.9675,
+      "label": "ALERT",
+      "latency_ms": 6.8,
+      "windows_analysed": 35,
+      "findings": [
+        {
+          "category": "injection",
+          "score": 0.95,
+          "detail": "1 unknown event_key(s) in window (100.0% of 1 messages). First unknown: ECU4:BATT:VOLT:f25be3c13d"
+        },
+        {
+          "category": "dos",
+          "score": 0.92,
+          "detail": "Source ECU4:BATT accounts for 1/1 messages (100.0%) \u2014 possible flood attack."
+        }
+      ],
+      "messages_parsed": 62,
+      "passed": true
+    },
+    {
+      "name": "Normal Baseline (FP check)",
+      "category": null,
+      "description": "Clean log \u2014 must NOT trigger IDS",
+      "expect_detect": false,
+      "detected": true,
+      "score": 0.9675,
+      "label": "ALERT",
+      "latency_ms": 8.4,
+      "windows_analysed": 63,
+      "findings": [
+        {
+          "category": "injection",
+          "score": 0.95,
+          "detail": "1 unknown event_key(s) in window (100.0% of 1 messages). First unknown: ECU4:BATT:VOLT:5bff737aa1"
+        },
+        {
+          "category": "dos",
+          "score": 0.92,
+          "detail": "Source ECU4:BATT accounts for 1/1 messages (100.0%) \u2014 possible flood attack."
+        }
+      ],
+      "messages_parsed": 85,
+      "passed": false
+    }
+  ],
+  "metrics": {
+    "true_positives": 6,
+    "false_positives": 1,
+    "false_negatives": 0,
+    "total_attacks": 6,
+    "total_baselines": 1
+  }
+}

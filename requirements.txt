@@ -1,0 +1,37 @@
+# ── Core ML ──────────────────────────────────
+torch==2.1.0
+transformers==4.36.0
+datasets==2.14.0
+peft==0.7.0
+trl==0.7.4
+bitsandbytes==0.41.3
+accelerate==0.24.0
+sentencepiece
+protobuf
+safetensors
+
+# ── Automotive ───────────────────────────────
+obd==0.7.1
+pyserial==3.5
+python-can==4.3.1
+
+# ── Monitoring & Logging ─────────────────────
+wandb
+tensorboard
+matplotlib
+scikit-learn
+rouge-score
+evaluate
+numpy
+pandas
+tqdm
+
+# ── API / Interface ───────────────────────────
+flask==3.0.0
+flask-socketio==5.3.6
+streamlit
+
+# ── Utilities ────────────────────────────────
+python-dotenv
+psutil
+SpeechRecognition

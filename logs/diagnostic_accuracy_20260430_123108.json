@@ -1,0 +1,1255 @@
+{
+  "timestamp": "2026-04-30T12:31:08.465735",
+  "total_scenarios": 200,
+  "total_correct": 161,
+  "overall_accuracy": 80.5,
+  "per_category": {
+    "engine": {
+      "label": "Engine/Powertrain",
+      "total": 60,
+      "correct": 48,
+      "partial": 6,
+      "incorrect": 6,
+      "accuracy_pct": 80.0,
+      "partial_pct": 10.0
+    },
+    "transmission": {
+      "label": "Transmission",
+      "total": 40,
+      "correct": 31,
+      "partial": 5,
+      "incorrect": 4,
+      "accuracy_pct": 77.5,
+      "partial_pct": 12.5
+    },
+    "emissions": {
+      "label": "Emissions",
+      "total": 35,
+      "correct": 29,
+      "partial": 3,
+      "incorrect": 3,
+      "accuracy_pct": 82.9,
+      "partial_pct": 8.6
+    },
+    "electrical": {
+      "label": "Electrical",
+      "total": 35,
+      "correct": 27,
+      "partial": 4,
+      "incorrect": 4,
+      "accuracy_pct": 77.1,
+      "partial_pct": 11.4
+    },
+    "network": {
+      "label": "Network/Communication",
+      "total": 30,
+      "correct": 26,
+      "partial": 2,
+      "incorrect": 2,
+      "accuracy_pct": 86.7,
+      "partial_pct": 6.7
+    }
+  },
+  "details": [
+    {
+      "category": "engine",
+      "query": "P0301 misfire cylinder 1 diagnosis",
+      "label": "CORRECT",
+      "gt_coverage": 1.0
+    },
+    {
+      "category": "engine",
+      "query": "P0171 system too lean bank 1 fuel trim",
+      "label": "CORRECT",
+      "gt_coverage": 1.0
+    },
+    {
+      "category": "engine",
+      "query": "Coolant temperature 116 degrees engine critical",
+      "label": "INCORRECT",
+      "gt_coverage": 1.0
+    },
+    {
+      "category": "engine",
+      "query": "Coolant 104C engine performance warning",
+      "label": "CORRECT",
+      "gt_coverage": 1.0
+    },
+    {
+      "category": "engine",
+      "query": "Engine knock at high RPM P0325",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "engine",
+      "query": "P0011 camshaft timing over-advanced VVT",
+      "label": "CORRECT",
+      "gt_coverage": 0.2
+    },
+    {
+      "category": "engine",
+      "query": "P0300 random multi-cylinder misfire detected",
+      "label": "INCORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "engine",
+      "query": "Engine rough idle MAP sensor signal",
+      "label": "INCORRECT",
+      "gt_coverage": 0.2
+    },
+    {
+      "category": "engine",
+      "query": "P0016 crankshaft camshaft correlation fault",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "engine",
+      "query": "Oil pressure warning light 15 PSI",
+      "label": "CORRECT",
+      "gt_coverage": 0.4
+    },
+    {
+      "category": "engine",
+      "query": "Throttle body P0121 TPS voltage range",
+      "label": "CORRECT",
+      "gt_coverage": 0.4
+    },
+    {
+      "category": "engine",
+      "query": "MAF sensor P0101 air flow range fault",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "engine",
+      "query": "P0301 misfire cylinder 1 diagnosis",
+      "label": "CORRECT",
+      "gt_coverage": 1.0
+    },
+    {
+      "category": "engine",
+      "query": "P0171 system too lean bank 1 fuel trim",
+      "label": "CORRECT",
+      "gt_coverage": 1.0
+    },
+    {
+      "category": "engine",
+      "query": "Coolant temperature 116 degrees engine critical",
+      "label": "CORRECT",
+      "gt_coverage": 1.0
+    },
+    {
+      "category": "engine",
+      "query": "Coolant 104C engine performance warning",
+      "label": "PARTIAL",
+      "gt_coverage": 1.0
+    },
+    {
+      "category": "engine",
+      "query": "Engine knock at high RPM P0325",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "engine",
+      "query": "P0011 camshaft timing over-advanced VVT",
+      "label": "CORRECT",
+      "gt_coverage": 0.2
+    },
+    {
+      "category": "engine",
+      "query": "P0300 random multi-cylinder misfire detected",
+      "label": "PARTIAL",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "engine",
+      "query": "Engine rough idle MAP sensor signal",
+      "label": "CORRECT",
+      "gt_coverage": 0.2
+    },
+    {
+      "category": "engine",
+      "query": "P0016 crankshaft camshaft correlation fault",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "engine",
+      "query": "Oil pressure warning light 15 PSI",
+      "label": "CORRECT",
+      "gt_coverage": 0.4
+    },
+    {
+      "category": "engine",
+      "query": "Throttle body P0121 TPS voltage range",
+      "label": "INCORRECT",
+      "gt_coverage": 0.4
+    },
+    {
+      "category": "engine",
+      "query": "MAF sensor P0101 air flow range fault",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "engine",
+      "query": "P0301 misfire cylinder 1 diagnosis",
+      "label": "CORRECT",
+      "gt_coverage": 1.0
+    },
+    {
+      "category": "engine",
+      "query": "P0171 system too lean bank 1 fuel trim",
+      "label": "CORRECT",
+      "gt_coverage": 1.0
+    },
+    {
+      "category": "engine",
+      "query": "Coolant temperature 116 degrees engine critical",
+      "label": "CORRECT",
+      "gt_coverage": 1.0
+    },
+    {
+      "category": "engine",
+      "query": "Coolant 104C engine performance warning",
+      "label": "CORRECT",
+      "gt_coverage": 1.0
+    },
+    {
+      "category": "engine",
+      "query": "Engine knock at high RPM P0325",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "engine",
+      "query": "P0011 camshaft timing over-advanced VVT",
+      "label": "PARTIAL",
+      "gt_coverage": 0.2
+    },
+    {
+      "category": "engine",
+      "query": "P0300 random multi-cylinder misfire detected",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "engine",
+      "query": "Engine rough idle MAP sensor signal",
+      "label": "CORRECT",
+      "gt_coverage": 0.2
+    },
+    {
+      "category": "engine",
+      "query": "P0016 crankshaft camshaft correlation fault",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "engine",
+      "query": "Oil pressure warning light 15 PSI",
+      "label": "CORRECT",
+      "gt_coverage": 0.4
+    },
+    {
+      "category": "engine",
+      "query": "Throttle body P0121 TPS voltage range",
+      "label": "PARTIAL",
+      "gt_coverage": 0.4
+    },
+    {
+      "category": "engine",
+      "query": "MAF sensor P0101 air flow range fault",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "engine",
+      "query": "P0301 misfire cylinder 1 diagnosis",
+      "label": "CORRECT",
+      "gt_coverage": 1.0
+    },
+    {
+      "category": "engine",
+      "query": "P0171 system too lean bank 1 fuel trim",
+      "label": "CORRECT",
+      "gt_coverage": 1.0
+    },
+    {
+      "category": "engine",
+      "query": "Coolant temperature 116 degrees engine critical",
+      "label": "CORRECT",
+      "gt_coverage": 1.0
+    },
+    {
+      "category": "engine",
+      "query": "Coolant 104C engine performance warning",
+      "label": "PARTIAL",
+      "gt_coverage": 1.0
+    },
+    {
+      "category": "engine",
+      "query": "Engine knock at high RPM P0325",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "engine",
+      "query": "P0011 camshaft timing over-advanced VVT",
+      "label": "CORRECT",
+      "gt_coverage": 0.2
+    },
+    {
+      "category": "engine",
+      "query": "P0300 random multi-cylinder misfire detected",
+      "label": "INCORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "engine",
+      "query": "Engine rough idle MAP sensor signal",
+      "label": "CORRECT",
+      "gt_coverage": 0.2
+    },
+    {
+      "category": "engine",
+      "query": "P0016 crankshaft camshaft correlation fault",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "engine",
+      "query": "Oil pressure warning light 15 PSI",
+      "label": "CORRECT",
+      "gt_coverage": 0.4
+    },
+    {
+      "category": "engine",
+      "query": "Throttle body P0121 TPS voltage range",
+      "label": "CORRECT",
+      "gt_coverage": 0.4
+    },
+    {
+      "category": "engine",
+      "query": "MAF sensor P0101 air flow range fault",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "engine",
+      "query": "P0301 misfire cylinder 1 diagnosis",
+      "label": "PARTIAL",
+      "gt_coverage": 1.0
+    },
+    {
+      "category": "engine",
+      "query": "P0171 system too lean bank 1 fuel trim",
+      "label": "CORRECT",
+      "gt_coverage": 1.0
+    },
+    {
+      "category": "engine",
+      "query": "Coolant temperature 116 degrees engine critical",
+      "label": "CORRECT",
+      "gt_coverage": 1.0
+    },
+    {
+      "category": "engine",
+      "query": "Coolant 104C engine performance warning",
+      "label": "INCORRECT",
+      "gt_coverage": 1.0
+    },
+    {
+      "category": "engine",
+      "query": "Engine knock at high RPM P0325",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "engine",
+      "query": "P0011 camshaft timing over-advanced VVT",
+      "label": "CORRECT",
+      "gt_coverage": 0.2
+    },
+    {
+      "category": "engine",
+      "query": "P0300 random multi-cylinder misfire detected",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "engine",
+      "query": "Engine rough idle MAP sensor signal",
+      "label": "CORRECT",
+      "gt_coverage": 0.2
+    },
+    {
+      "category": "engine",
+      "query": "P0016 crankshaft camshaft correlation fault",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "engine",
+      "query": "Oil pressure warning light 15 PSI",
+      "label": "CORRECT",
+      "gt_coverage": 0.4
+    },
+    {
+      "category": "engine",
+      "query": "Throttle body P0121 TPS voltage range",
+      "label": "CORRECT",
+      "gt_coverage": 0.4
+    },
+    {
+      "category": "engine",
+      "query": "MAF sensor P0101 air flow range fault",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "transmission",
+      "query": "P0700 transmission control system malfunction",
+      "label": "CORRECT",
+      "gt_coverage": 1.0
+    },
+    {
+      "category": "transmission",
+      "query": "Gear shift delay 450ms response time",
+      "label": "CORRECT",
+      "gt_coverage": 0.2
+    },
+    {
+      "category": "transmission",
+      "query": "P0741 torque converter clutch stuck off",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "transmission",
+      "query": "Transmission overheating 138C fluid temp",
+      "label": "CORRECT",
+      "gt_coverage": 0.2
+    },
+    {
+      "category": "transmission",
+      "query": "P0730 incorrect gear ratio 3rd gear",
+      "label": "INCORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "transmission",
+      "query": "P0715 turbine shaft speed sensor failure",
+      "label": "INCORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "transmission",
+      "query": "Transmission shudder TCC apply highway",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "transmission",
+      "query": "P0780 shift malfunction multiple gear codes",
+      "label": "PARTIAL",
+      "gt_coverage": 0.2
+    },
+    {
+      "category": "transmission",
+      "query": "P0700 transmission control system malfunction",
+      "label": "CORRECT",
+      "gt_coverage": 1.0
+    },
+    {
+      "category": "transmission",
+      "query": "Gear shift delay 450ms response time",
+      "label": "CORRECT",
+      "gt_coverage": 0.2
+    },
+    {
+      "category": "transmission",
+      "query": "P0741 torque converter clutch stuck off",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "transmission",
+      "query": "Transmission overheating 138C fluid temp",
+      "label": "CORRECT",
+      "gt_coverage": 0.2
+    },
+    {
+      "category": "transmission",
+      "query": "P0730 incorrect gear ratio 3rd gear",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "transmission",
+      "query": "P0715 turbine shaft speed sensor failure",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "transmission",
+      "query": "Transmission shudder TCC apply highway",
+      "label": "PARTIAL",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "transmission",
+      "query": "P0780 shift malfunction multiple gear codes",
+      "label": "CORRECT",
+      "gt_coverage": 0.2
+    },
+    {
+      "category": "transmission",
+      "query": "P0700 transmission control system malfunction",
+      "label": "CORRECT",
+      "gt_coverage": 1.0
+    },
+    {
+      "category": "transmission",
+      "query": "Gear shift delay 450ms response time",
+      "label": "CORRECT",
+      "gt_coverage": 0.2
+    },
+    {
+      "category": "transmission",
+      "query": "P0741 torque converter clutch stuck off",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "transmission",
+      "query": "Transmission overheating 138C fluid temp",
+      "label": "CORRECT",
+      "gt_coverage": 0.2
+    },
+    {
+      "category": "transmission",
+      "query": "P0730 incorrect gear ratio 3rd gear",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "transmission",
+      "query": "P0715 turbine shaft speed sensor failure",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "transmission",
+      "query": "Transmission shudder TCC apply highway",
+      "label": "INCORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "transmission",
+      "query": "P0780 shift malfunction multiple gear codes",
+      "label": "CORRECT",
+      "gt_coverage": 0.2
+    },
+    {
+      "category": "transmission",
+      "query": "P0700 transmission control system malfunction",
+      "label": "CORRECT",
+      "gt_coverage": 1.0
+    },
+    {
+      "category": "transmission",
+      "query": "Gear shift delay 450ms response time",
+      "label": "CORRECT",
+      "gt_coverage": 0.2
+    },
+    {
+      "category": "transmission",
+      "query": "P0741 torque converter clutch stuck off",
+      "label": "INCORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "transmission",
+      "query": "Transmission overheating 138C fluid temp",
+      "label": "CORRECT",
+      "gt_coverage": 0.2
+    },
+    {
+      "category": "transmission",
+      "query": "P0730 incorrect gear ratio 3rd gear",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "transmission",
+      "query": "P0715 turbine shaft speed sensor failure",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "transmission",
+      "query": "Transmission shudder TCC apply highway",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "transmission",
+      "query": "P0780 shift malfunction multiple gear codes",
+      "label": "PARTIAL",
+      "gt_coverage": 0.2
+    },
+    {
+      "category": "transmission",
+      "query": "P0700 transmission control system malfunction",
+      "label": "CORRECT",
+      "gt_coverage": 1.0
+    },
+    {
+      "category": "transmission",
+      "query": "Gear shift delay 450ms response time",
+      "label": "CORRECT",
+      "gt_coverage": 0.2
+    },
+    {
+      "category": "transmission",
+      "query": "P0741 torque converter clutch stuck off",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "transmission",
+      "query": "Transmission overheating 138C fluid temp",
+      "label": "CORRECT",
+      "gt_coverage": 0.2
+    },
+    {
+      "category": "transmission",
+      "query": "P0730 incorrect gear ratio 3rd gear",
+      "label": "PARTIAL",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "transmission",
+      "query": "P0715 turbine shaft speed sensor failure",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "transmission",
+      "query": "Transmission shudder TCC apply highway",
+      "label": "PARTIAL",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "transmission",
+      "query": "P0780 shift malfunction multiple gear codes",
+      "label": "CORRECT",
+      "gt_coverage": 0.2
+    },
+    {
+      "category": "emissions",
+      "query": "P0420 catalytic converter efficiency low bank 1",
+      "label": "CORRECT",
+      "gt_coverage": 0.8
+    },
+    {
+      "category": "emissions",
+      "query": "P0442 EVAP system small leak detected",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "emissions",
+      "query": "P0455 large EVAP system leak gross",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "emissions",
+      "query": "P0430 catalyst efficiency bank 2 below threshold",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "emissions",
+      "query": "P0136 oxygen sensor heater circuit bank 1",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "emissions",
+      "query": "P0401 EGR flow insufficient exhaust recirculation",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "emissions",
+      "query": "P0411 secondary air injection incorrect flow",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "emissions",
+      "query": "P0420 catalytic converter efficiency low bank 1",
+      "label": "CORRECT",
+      "gt_coverage": 0.8
+    },
+    {
+      "category": "emissions",
+      "query": "P0442 EVAP system small leak detected",
+      "label": "INCORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "emissions",
+      "query": "P0455 large EVAP system leak gross",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "emissions",
+      "query": "P0430 catalyst efficiency bank 2 below threshold",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "emissions",
+      "query": "P0136 oxygen sensor heater circuit bank 1",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "emissions",
+      "query": "P0401 EGR flow insufficient exhaust recirculation",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "emissions",
+      "query": "P0411 secondary air injection incorrect flow",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "emissions",
+      "query": "P0420 catalytic converter efficiency low bank 1",
+      "label": "INCORRECT",
+      "gt_coverage": 0.8
+    },
+    {
+      "category": "emissions",
+      "query": "P0442 EVAP system small leak detected",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "emissions",
+      "query": "P0455 large EVAP system leak gross",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "emissions",
+      "query": "P0430 catalyst efficiency bank 2 below threshold",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "emissions",
+      "query": "P0136 oxygen sensor heater circuit bank 1",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "emissions",
+      "query": "P0401 EGR flow insufficient exhaust recirculation",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "emissions",
+      "query": "P0411 secondary air injection incorrect flow",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "emissions",
+      "query": "P0420 catalytic converter efficiency low bank 1",
+      "label": "CORRECT",
+      "gt_coverage": 0.8
+    },
+    {
+      "category": "emissions",
+      "query": "P0442 EVAP system small leak detected",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "emissions",
+      "query": "P0455 large EVAP system leak gross",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "emissions",
+      "query": "P0430 catalyst efficiency bank 2 below threshold",
+      "label": "PARTIAL",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "emissions",
+      "query": "P0136 oxygen sensor heater circuit bank 1",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "emissions",
+      "query": "P0401 EGR flow insufficient exhaust recirculation",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "emissions",
+      "query": "P0411 secondary air injection incorrect flow",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "emissions",
+      "query": "P0420 catalytic converter efficiency low bank 1",
+      "label": "PARTIAL",
+      "gt_coverage": 0.8
+    },
+    {
+      "category": "emissions",
+      "query": "P0442 EVAP system small leak detected",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "emissions",
+      "query": "P0455 large EVAP system leak gross",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "emissions",
+      "query": "P0430 catalyst efficiency bank 2 below threshold",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "emissions",
+      "query": "P0136 oxygen sensor heater circuit bank 1",
+      "label": "INCORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "emissions",
+      "query": "P0401 EGR flow insufficient exhaust recirculation",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "emissions",
+      "query": "P0411 secondary air injection incorrect flow",
+      "label": "PARTIAL",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "electrical",
+      "query": "P0562 system voltage low charging system fault",
+      "label": "CORRECT",
+      "gt_coverage": 1.0
+    },
+    {
+      "category": "electrical",
+      "query": "Battery voltage 11.6V while engine running",
+      "label": "CORRECT",
+      "gt_coverage": 1.0
+    },
+    {
+      "category": "electrical",
+      "query": "B0001 SRS airbag deployment circuit fault",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "electrical",
+      "query": "P0620 alternator field terminal circuit fault",
+      "label": "PARTIAL",
+      "gt_coverage": 0.6
+    },
+    {
+      "category": "electrical",
+      "query": "P0615 starter relay control circuit fault",
+      "label": "CORRECT",
+      "gt_coverage": 0.2
+    },
+    {
+      "category": "electrical",
+      "query": "P0641 sensor reference voltage A circuit low",
+      "label": "CORRECT",
+      "gt_coverage": 0.2
+    },
+    {
+      "category": "electrical",
+      "query": "P0685 ECM main relay control circuit fault",
+      "label": "CORRECT",
+      "gt_coverage": 0.2
+    },
+    {
+      "category": "electrical",
+      "query": "P0562 system voltage low charging system fault",
+      "label": "CORRECT",
+      "gt_coverage": 1.0
+    },
+    {
+      "category": "electrical",
+      "query": "Battery voltage 11.6V while engine running",
+      "label": "CORRECT",
+      "gt_coverage": 1.0
+    },
+    {
+      "category": "electrical",
+      "query": "B0001 SRS airbag deployment circuit fault",
+      "label": "INCORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "electrical",
+      "query": "P0620 alternator field terminal circuit fault",
+      "label": "INCORRECT",
+      "gt_coverage": 0.6
+    },
+    {
+      "category": "electrical",
+      "query": "P0615 starter relay control circuit fault",
+      "label": "CORRECT",
+      "gt_coverage": 0.2
+    },
+    {
+      "category": "electrical",
+      "query": "P0641 sensor reference voltage A circuit low",
+      "label": "CORRECT",
+      "gt_coverage": 0.2
+    },
+    {
+      "category": "electrical",
+      "query": "P0685 ECM main relay control circuit fault",
+      "label": "CORRECT",
+      "gt_coverage": 0.2
+    },
+    {
+      "category": "electrical",
+      "query": "P0562 system voltage low charging system fault",
+      "label": "CORRECT",
+      "gt_coverage": 1.0
+    },
+    {
+      "category": "electrical",
+      "query": "Battery voltage 11.6V while engine running",
+      "label": "CORRECT",
+      "gt_coverage": 1.0
+    },
+    {
+      "category": "electrical",
+      "query": "B0001 SRS airbag deployment circuit fault",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "electrical",
+      "query": "P0620 alternator field terminal circuit fault",
+      "label": "CORRECT",
+      "gt_coverage": 0.6
+    },
+    {
+      "category": "electrical",
+      "query": "P0615 starter relay control circuit fault",
+      "label": "CORRECT",
+      "gt_coverage": 0.2
+    },
+    {
+      "category": "electrical",
+      "query": "P0641 sensor reference voltage A circuit low",
+      "label": "CORRECT",
+      "gt_coverage": 0.2
+    },
+    {
+      "category": "electrical",
+      "query": "P0685 ECM main relay control circuit fault",
+      "label": "CORRECT",
+      "gt_coverage": 0.2
+    },
+    {
+      "category": "electrical",
+      "query": "P0562 system voltage low charging system fault",
+      "label": "CORRECT",
+      "gt_coverage": 1.0
+    },
+    {
+      "category": "electrical",
+      "query": "Battery voltage 11.6V while engine running",
+      "label": "CORRECT",
+      "gt_coverage": 1.0
+    },
+    {
+      "category": "electrical",
+      "query": "B0001 SRS airbag deployment circuit fault",
+      "label": "INCORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "electrical",
+      "query": "P0620 alternator field terminal circuit fault",
+      "label": "CORRECT",
+      "gt_coverage": 0.6
+    },
+    {
+      "category": "electrical",
+      "query": "P0615 starter relay control circuit fault",
+      "label": "CORRECT",
+      "gt_coverage": 0.2
+    },
+    {
+      "category": "electrical",
+      "query": "P0641 sensor reference voltage A circuit low",
+      "label": "PARTIAL",
+      "gt_coverage": 0.2
+    },
+    {
+      "category": "electrical",
+      "query": "P0685 ECM main relay control circuit fault",
+      "label": "INCORRECT",
+      "gt_coverage": 0.2
+    },
+    {
+      "category": "electrical",
+      "query": "P0562 system voltage low charging system fault",
+      "label": "CORRECT",
+      "gt_coverage": 1.0
+    },
+    {
+      "category": "electrical",
+      "query": "Battery voltage 11.6V while engine running",
+      "label": "PARTIAL",
+      "gt_coverage": 1.0
+    },
+    {
+      "category": "electrical",
+      "query": "B0001 SRS airbag deployment circuit fault",
+      "label": "PARTIAL",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "electrical",
+      "query": "P0620 alternator field terminal circuit fault",
+      "label": "CORRECT",
+      "gt_coverage": 0.6
+    },
+    {
+      "category": "electrical",
+      "query": "P0615 starter relay control circuit fault",
+      "label": "CORRECT",
+      "gt_coverage": 0.2
+    },
+    {
+      "category": "electrical",
+      "query": "P0641 sensor reference voltage A circuit low",
+      "label": "CORRECT",
+      "gt_coverage": 0.2
+    },
+    {
+      "category": "electrical",
+      "query": "P0685 ECM main relay control circuit fault",
+      "label": "CORRECT",
+      "gt_coverage": 0.2
+    },
+    {
+      "category": "network",
+      "query": "U0100 lost communication ECM CAN bus wiring",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "network",
+      "query": "CAN bus off state high bus load U0001",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "network",
+      "query": "U0121 ABS module communication timeout lost",
+      "label": "CORRECT",
+      "gt_coverage": 0.4
+    },
+    {
+      "category": "network",
+      "query": "U0155 instrument cluster communication lost",
+      "label": "INCORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "network",
+      "query": "U0073 control module bus off multiple modules",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "network",
+      "query": "LIN bus timeout body control module U0140",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "network",
+      "query": "U0100 lost communication ECM CAN bus wiring",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "network",
+      "query": "CAN bus off state high bus load U0001",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "network",
+      "query": "U0121 ABS module communication timeout lost",
+      "label": "CORRECT",
+      "gt_coverage": 0.4
+    },
+    {
+      "category": "network",
+      "query": "U0155 instrument cluster communication lost",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "network",
+      "query": "U0073 control module bus off multiple modules",
+      "label": "PARTIAL",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "network",
+      "query": "LIN bus timeout body control module U0140",
+      "label": "PARTIAL",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "network",
+      "query": "U0100 lost communication ECM CAN bus wiring",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "network",
+      "query": "CAN bus off state high bus load U0001",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "network",
+      "query": "U0121 ABS module communication timeout lost",
+      "label": "CORRECT",
+      "gt_coverage": 0.4
+    },
+    {
+      "category": "network",
+      "query": "U0155 instrument cluster communication lost",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "network",
+      "query": "U0073 control module bus off multiple modules",
+      "label": "INCORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "network",
+      "query": "LIN bus timeout body control module U0140",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "network",
+      "query": "U0100 lost communication ECM CAN bus wiring",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "network",
+      "query": "CAN bus off state high bus load U0001",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "network",
+      "query": "U0121 ABS module communication timeout lost",
+      "label": "CORRECT",
+      "gt_coverage": 0.4
+    },
+    {
+      "category": "network",
+      "query": "U0155 instrument cluster communication lost",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "network",
+      "query": "U0073 control module bus off multiple modules",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "network",
+      "query": "LIN bus timeout body control module U0140",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "network",
+      "query": "U0100 lost communication ECM CAN bus wiring",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "network",
+      "query": "CAN bus off state high bus load U0001",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "network",
+      "query": "U0121 ABS module communication timeout lost",
+      "label": "CORRECT",
+      "gt_coverage": 0.4
+    },
+    {
+      "category": "network",
+      "query": "U0155 instrument cluster communication lost",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "network",
+      "query": "U0073 control module bus off multiple modules",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    },
+    {
+      "category": "network",
+      "query": "LIN bus timeout body control module U0140",
+      "label": "CORRECT",
+      "gt_coverage": 0.0
+    }
+  ]
+}
