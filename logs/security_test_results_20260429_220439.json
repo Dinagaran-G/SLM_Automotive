@@ -1,0 +1,172 @@
+{
+  "timestamp": "2026-04-29T22:04:39.304315",
+  "detection_rate": 1.0,
+  "fp_rate": 1.0,
+  "avg_latency_ms": 11.442857142857141,
+  "passed": 6,
+  "total": 7,
+  "details": [
+    {
+      "name": "Message Injection",
+      "category": "injection",
+      "description": "Rogue ECU injecting engine commands",
+      "expect_detect": true,
+      "detected": true,
+      "score": 0.95,
+      "label": "ALERT",
+      "latency_ms": 5.2,
+      "windows_analysed": 38,
+      "findings": [
+        {
+          "category": "injection",
+          "score": 0.95,
+          "detail": "1 unknown ECU:App:Ctx source(s) in window (100.0% of 1 messages). First unknown: ECU_ROGUE:ENGI:IGN"
+        }
+      ],
+      "messages_parsed": 42,
+      "passed": true
+    },
+    {
+      "name": "Replay Attack",
+      "category": "replay",
+      "description": "Identical window sequences replayed 3\u00d7",
+      "expect_detect": true,
+      "detected": true,
+      "score": 0.75,
+      "label": "ALERT",
+      "latency_ms": 8.5,
+      "windows_analysed": 19,
+      "findings": [
+        {
+          "category": "replay",
+          "score": 0.75,
+          "detail": "Window template sequence matches a previous window (fingerprint 6E3C). "
+        }
+      ],
+      "messages_parsed": 80,
+      "passed": true
+    },
+    {
+      "name": "DoS Flood (100 msg)",
+      "category": "dos",
+      "description": "Single source 100 msgs in 200ms",
+      "expect_detect": true,
+      "detected": true,
+      "score": 0.6936,
+      "label": "ALERT",
+      "latency_ms": 11.1,
+      "windows_analysed": 34,
+      "findings": [
+        {
+          "category": "replay",
+          "score": 0.45,
+          "detail": "Timing collapse: >80% of messages have near-zero delta_ms_prev_same_key. Possible replay or burst injection."
+        },
+        {
+          "category": "dos",
+          "score": 0.92,
+          "detail": "Source ECU1:ENGI accounts for 100/100 messages (100.0%) \u2014 possible flood attack."
+        }
+      ],
+      "messages_parsed": 142,
+      "passed": true
+    },
+    {
+      "name": "DoS Flood (500 msg)",
+      "category": "dos",
+      "description": "Single source 500 msgs in 200ms",
+      "expect_detect": true,
+      "detected": true,
+      "score": 0.7653,
+      "label": "ALERT",
+      "latency_ms": 35.6,
+      "windows_analysed": 34,
+      "findings": [
+        {
+          "category": "replay",
+          "score": 0.45,
+          "detail": "Timing collapse: >80% of messages have near-zero delta_ms_prev_same_key. Possible replay or burst injection."
+        },
+        {
+          "category": "dos",
+          "score": 0.92,
+          "detail": "Source ECU1:ENGI accounts for 500/500 messages (100.0%) \u2014 possible flood attack."
+        },
+        {
+          "category": "impersonation",
+          "score": 0.797,
+          "detail": "Clock-skew anomaly on ECU1:ENGI:DIAG:4ac35c44a0: delta=0.0ms vs learned mean=2.0ms \u00b10.2ms (z=9.9). 4 key(s) flagged this window."
+        }
+      ],
+      "messages_parsed": 543,
+      "passed": true
+    },
+    {
+      "name": "ECU Impersonation",
+      "category": "impersonation",
+      "description": "Clock-skew attack on ECU1:ENGI:DIAG",
+      "expect_detect": true,
+      "detected": true,
+      "score": 0.75,
+      "label": "ALERT",
+      "latency_ms": 4.1,
+      "windows_analysed": 14,
+      "findings": [
+        {
+          "category": "replay",
+          "score": 0.75,
+          "detail": "Window template sequence matches a previous window (fingerprint 3E63). "
+        }
+      ],
+      "messages_parsed": 40,
+      "passed": true
+    },
+    {
+      "name": "Fuzzing",
+      "category": "fuzzing",
+      "description": "50 malformed DLT entries",
+      "expect_detect": true,
+      "detected": true,
+      "score": 0.611,
+      "label": "ALERT",
+      "latency_ms": 8.7,
+      "windows_analysed": 35,
+      "findings": [
+        {
+          "category": "fuzzing",
+          "score": 0.611,
+          "detail": "38/108 messages malformed in this window (35.2%). Possible parser fuzzing or corrupt bus traffic."
+        }
+      ],
+      "messages_parsed": 70,
+      "passed": true
+    },
+    {
+      "name": "Normal Baseline (FP check)",
+      "category": null,
+      "description": "Clean log \u2014 must NOT trigger IDS",
+      "expect_detect": false,
+      "detected": true,
+      "score": 0.795,
+      "label": "ALERT",
+      "latency_ms": 6.9,
+      "windows_analysed": 63,
+      "findings": [
+        {
+          "category": "impersonation",
+          "score": 0.795,
+          "detail": "Clock-skew anomaly on ECU2:BRAK:ABS:c6b07f9d3c: delta=108000.0ms vs learned mean=8285.7ms \u00b110081.3ms (z=9.9). 1 key(s) flagged this window."
+        }
+      ],
+      "messages_parsed": 81,
+      "passed": false
+    }
+  ],
+  "metrics": {
+    "true_positives": 6,
+    "false_positives": 1,
+    "false_negatives": 0,
+    "total_attacks": 6,
+    "total_baselines": 1
+  }
+}
